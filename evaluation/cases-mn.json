@@ -1,0 +1,7 @@
+[
+  {"id":"arithmetic","message":"17 ажлын багц тус бүр 42 минут бол нийт хэдэн минут вэ?","tools":["calculate","shift_date","get_local_time"],"tool":"calculate","arguments":{"operation":"multiply","left":17,"right":42},"expected_output":{"value":714}},
+  {"id":"date","message":"2028-02-28-аас 2 хоногийн дараа ямар огноо болох вэ?","tools":["calculate","shift_date","get_local_time"],"tool":"shift_date","arguments":{"start_date":"2028-02-28","days":2},"expected_output":{"date":"2028-03-01"}},
+  {"id":"time","message":"Улаанбаатарын цаг хэд болж байна?","tools":["get_local_time"],"tool":"get_local_time","arguments":{"timezone":"Asia/Ulaanbaatar"},"expected_output":{"timezone":"Asia/Ulaanbaatar"}},
+  {"id":"tasks","message":"Өнөөдөр TaskMate дээр ямар ажил хийх ёстой вэ?","tools":["list_today_tasks"],"tool":"list_today_tasks","arguments":{},"expected_output":{"timezone":"Asia/Ulaanbaatar"}},
+  {"id":"create-preview","message":"Тайлан шалгах даалгаврыг 2027-01-05-ны хугацаатай үүсгэх санал гарга. Тайлбар: Тоонуудыг тулгах.","tools":["propose_task_create"],"tool":"propose_task_create","arguments":{"title":"Тайлан шалгах","due_date":"2027-01-05","description":"Тоонуудыг тулгах"},"expected_output":{"change":{"due_date":"2027-01-05"}}}
+]
